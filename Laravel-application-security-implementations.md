@@ -93,8 +93,7 @@ $request->session()->invalidate();
 $request->session()->regenerateToken();
 ```
 
-
-Installation
+### Installation
 
 1. Clone the repository
 
