@@ -94,13 +94,21 @@ Installation
 
 1.Clone the repository
 
-2.Install dependencies:
+
+2. Install dependencies:
+```bash
 composer install
 npm install
+```
+
 
 3.Set up environment:
+
+```bash
 cp .env.example .env
 php artisan key:generate
+```
+
 
 
 4. Configure your `.env` file with database and mail settings:
@@ -122,7 +130,7 @@ MAIL_ENCRYPTION=tls
 
 
 
-4. Run migrations:
+5. Run migrations:
 ```bash
 php artisan migrate
 ```
