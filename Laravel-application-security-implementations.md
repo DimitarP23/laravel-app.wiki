@@ -1,4 +1,4 @@
-This guide will cover important security features implemented in my Laravel application, including rate limiting, password policies, and secure authentication flows. We'll explore both why these features are crucial and how to implement them effectively.
+This guide will cover important security features implemented in my Laravel application. We will talk about rate limiting, password policies, and secure authentication flows. We'll explore both why these features are crucial and how to implement them effectively.
 
 1. Rate Limiting (Throttling)
 Why It's Important
