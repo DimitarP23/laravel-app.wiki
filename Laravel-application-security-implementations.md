@@ -91,6 +91,7 @@ $request->session()->regenerateToken();
 
 
 Installation
+
 1.Clone the repository
 
 2.Install dependencies:
@@ -121,7 +122,6 @@ php artisan migrate
 
 6.Start server:
 php artisan serve
-
 
 
 
