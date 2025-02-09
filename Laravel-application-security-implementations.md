@@ -102,7 +102,9 @@ npm install
 cp .env.example .env
 php artisan key:generate
 
-4.Configure your .env file with database and mail settings:
+
+4. Configure your `.env` file with database and mail settings:
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
@@ -116,8 +118,9 @@ MAIL_PORT=587
 MAIL_USERNAME=your_username
 MAIL_PASSWORD=your_password
 MAIL_ENCRYPTION=tls
+```
 
-5.Run migrations:
+
 
 4. Run migrations:
 ```bash
@@ -125,7 +128,7 @@ php artisan migrate
 ```
 
 
-6.Start server:
+5.Start server:
 php artisan serve
 
 
