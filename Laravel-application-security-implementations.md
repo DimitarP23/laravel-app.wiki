@@ -1,7 +1,7 @@
 This guide will cover important security features implemented in my Laravel application. We will talk about rate limiting, password policies, and secure authentication flows. We'll explore both why these features are crucial and how to implement them effectively.
 
-1. Rate Limiting (Throttling)
-Why It's Important
+1. Rate Limiting (Throttling) and
+why It's Important
 
 Rate limiting prevents brute force attacks by limiting the number of login attempts within a specific time frame. This protects user accounts from automated attacks.
 Implementation:
@@ -12,8 +12,8 @@ Implementation:
 Route::post('/login', [LoginController::class, 'store'])
     ->middleware('throttle:3,1');  // 3 attempts per minute
 ```
-2. Strong Password Policy
-Why It's Important
+2. Strong Password Policy and
+why It's Important
 
 Strong passwords are crucial for account security. Complex passwords are harder to crack and provide better protection against dictionary attacks.
 Implementation:
@@ -50,8 +50,8 @@ Display requirements to users:
     </ul>
 </div>
 
-3. Secure Password Reset Flow
-Why It's Important
+3. Secure Password Reset Flow and
+why It's Important
 
 A secure password reset process prevents unauthorized access and ensures that only legitimate users can reset their passwords.
 Implementation:
