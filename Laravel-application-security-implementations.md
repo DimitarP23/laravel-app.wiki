@@ -118,7 +118,12 @@ MAIL_PASSWORD=your_password
 MAIL_ENCRYPTION=tls
 
 5.Run migrations:
+
+4. Run migrations:
+```bash
 php artisan migrate
+```
+
 
 6.Start server:
 php artisan serve
