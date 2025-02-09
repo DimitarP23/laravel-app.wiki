@@ -123,6 +123,8 @@ php artisan migrate
 php artisan serve
 
 
+
+
 References
 
 Laravel Documentation: https://laravel.com/docs/10.x/authentication
