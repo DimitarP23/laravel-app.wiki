@@ -7,7 +7,7 @@ Implementation:
 
 ### Implementation
 ```php
-// routes/web.php
+
 Route::post('/login', [LoginController::class, 'store'])
     ->middleware('throttle:3,1');  // 3 attempts per minute
 ```
@@ -18,7 +18,7 @@ Implementation:
 
 ### Implementation
 ```php
-// app/Http/Controllers/Auth/ResetPasswordController.php
+
 use Illuminate\Validation\Rules\Password;
 
 public function store(Request $request)
@@ -37,7 +37,7 @@ public function store(Request $request)
 ```
 
 Display requirements to users:
-<!-- resources/views/auth/reset-password.blade.php -->
+
 <div class="form-text">
     Password must:
     <ul>
@@ -55,7 +55,7 @@ Implementation:
 
 ### Implementation
 ```php
-// app/Http/Controllers/Auth/ForgotPasswordController.php
+
 public function store(Request $request)
 {
     $request->validate(['email' => 'required|email']);
