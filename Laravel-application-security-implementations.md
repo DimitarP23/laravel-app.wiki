@@ -125,7 +125,9 @@ php artisan serve
 
 References
 -Laravel Documentation: https://laravel.com/docs/10.x/authentication
+
 -OWASP Password Storage Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+
 -NIST Digital Identity Guidelines: https://pages.nist.gov/800-63-3/sp800-63b.html
 
 Conclusion
