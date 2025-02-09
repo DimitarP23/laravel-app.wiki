@@ -92,7 +92,7 @@ $request->session()->regenerateToken();
 
 Installation
 
-1.Clone the repository
+1. Clone the repository
 
 
 2. Install dependencies:
@@ -102,7 +102,7 @@ npm install
 ```
 
 
-3.Set up environment:
+3. Set up environment:
 
 ```bash
 cp .env.example .env
@@ -136,7 +136,7 @@ php artisan migrate
 ```
 
 
-5.Start server:
+6. Start server:
 php artisan serve
 
 
